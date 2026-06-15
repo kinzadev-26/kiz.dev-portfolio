@@ -110,7 +110,7 @@ The app will be running at `http://localhost:5173` (Vite).
 Feel free to reach out!
 
 - **Email**: kinzaimtiaz313@gmail.com
-- **GitHub**: [github.com/kinzadev-26]github.com/kinzadev-26
-
+- **GitHub**:https://github.com/kinzadev-26
+- **Portfolio**:https://kizdev-portfolio.netlify.app/
 
 ---
